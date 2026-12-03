@@ -84,7 +84,7 @@
       </div>
     </div>
 
-    <!-- phones: floating search bar (Google-Maps style) -->
+    <!-- phones: floating search bar  -->
     <div class="m-topbar" id="mTopbar">
       <button class="m-icon" id="mBack" type="button" aria-label="Close the map">‹</button>
       <div class="m-search-slot" id="mSearchSlot"></div>
@@ -142,7 +142,7 @@
           <div class="card result" id="resultCard" hidden aria-live="polite">
             <div class="result-head" id="resultHead">
               <div>
-                <small class="eyebrow">Shortest walking route (Dijkstra)</small>
+                <small class="eyebrow">Shortest walking route</small>
                 <div class="distance"><span class="approx" id="resultApprox"></span><span id="resultDistance">–</span><small> m</small></div>
                 <div class="walk-time" id="resultTime"></div>
               </div>
@@ -161,16 +161,12 @@
               <li><label><input type="checkbox" data-layer="entrances" checked><span class="lg lg-entrance"></span>Possible building entrances</label></li>
               <li><label><input type="checkbox" data-layer="walkways" checked><span class="lg lg-walkway"></span>Original campus walkways (purple)</label></li>
               <li><label><input type="checkbox" data-layer="alternatives" checked><span class="lg lg-alt"></span>Alternative walking paths (orange)</label></li>
-              <li class="static sub"><span class="lg lg-alt"></span>Includes the Quadrangle internal walkway inside Eng'g Bldg. 1 (routable; length estimated)</li>
-              <li class="static sub"><span class="lg lg-alt-unverified"></span>Quadrangle tail across the TMFT block (display only)</li>
+              
               <li><label><input type="checkbox" data-layer="footprints"><span class="lg lg-footprint"></span>Building footprints (no-walk areas)</label></li>
               <li><label><input type="checkbox" data-layer="labels"><span class="lg lg-label">Aa</span>Show all building names</label></li>
               <li class="static"><span class="lg lg-start">A</span>Selected starting location</li>
               <li class="static"><span class="lg lg-dest">B</span>Selected destination</li>
-              <li class="static"><span class="lg lg-route"></span>Calculated walking route (Dijkstra)</li>
-              <li class="static sub"><span class="lg lg-quadglow"></span>Quadrangle part of the selected route</li>
-              <li class="static"><span class="lg lg-route-dash"></span>Route part across a lawn (inferred)</li>
-              <li class="static"><span class="lg lg-altroute"></span>Other route you are viewing (dashed)</li>
+              
             </ul>
             <h4>Buildings</h4>
             <ul class="building-key" id="buildingKey"></ul>
@@ -212,9 +208,9 @@
     <div class="wrap">
       <div class="section-head">
         <div>
-          <span class="eyebrow">Saved in SQLite</span>
+          
           <h2>Route history</h2>
-          <p class="muted">Every successful search is stored in <code>instance/psu_pathfinder.db</code>, so it is still here after the website restarts.</p>
+          <p class="muted">Every successful search is stored in <code>instance/psu_pathfinder.db</code>.</p>
         </div>
         <div class="section-actions">
           <button class="btn btn-outline" id="refreshHistory" type="button">Refresh</button>
